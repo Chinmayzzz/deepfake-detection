@@ -1,0 +1,7 @@
+venv
+client/node_modules
+__pycache__
+Dataset
+# files the API writes for each upload
+/image.jpg
+/video.mp4
